@@ -1,0 +1,348 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e4]:
+  - generic [ref=e5]:
+    - generic:
+      - link "logo" [ref=e7] [cursor=pointer]:
+        - /url: "#"
+        - img "logo" [ref=e8]
+      - list [ref=e11]:
+        - listitem [ref=e12]:
+          - link "CMH_V2.2.4X" [ref=e13] [cursor=pointer]:
+            - /url: javascript:;
+        - listitem "My notifications" [ref=e14]:
+          - list [ref=e15]:
+            - listitem [ref=e16]:
+              - link "" [ref=e17] [cursor=pointer]:
+                - /url: javascript:;
+                - generic [ref=e18]: 
+        - listitem [ref=e19]:
+          - link "admin " [ref=e20] [cursor=pointer]:
+            - /url: javascript:;
+            - generic [ref=e21]: admin
+            - generic [ref=e22]: 
+          - text:  
+        - listitem [ref=e23]:
+          - link " " [ref=e24] [cursor=pointer]:
+            - /url: javascript:;
+            - generic [ref=e25]: 
+            - generic [ref=e26]: 
+          - text: 
+  - generic [ref=e27]:
+    - list [ref=e29]:
+      - listitem [ref=e30]:
+        - link "Dispensary " [ref=e31] [cursor=pointer]:
+          - /url: "#/Dispensary"
+          - img [ref=e32]
+          - text: Dispensary
+          - generic: 
+      - listitem [ref=e33]:
+        - link "SocialService " [ref=e34] [cursor=pointer]:
+          - /url: "#/SSU"
+          - img [ref=e35]
+          - text: SocialService
+          - generic: 
+      - listitem [ref=e36]:
+        - link "OperationTheatre " [ref=e37] [cursor=pointer]:
+          - /url: "#/OperationTheatre"
+          - img [ref=e38]
+          - text: OperationTheatre
+          - generic: 
+      - listitem [ref=e39]:
+        - link "DynamicReport " [ref=e40] [cursor=pointer]:
+          - /url: "#/DynamicReport"
+          - img [ref=e41]
+          - text: DynamicReport
+          - generic: 
+      - listitem [ref=e42]:
+        - link "Doctor " [ref=e43] [cursor=pointer]:
+          - /url: "#/Doctors"
+          - img [ref=e44]
+          - text: Doctor
+          - generic: 
+      - listitem [ref=e45]:
+        - link "Appointment " [ref=e46] [cursor=pointer]:
+          - /url: "#/Appointment"
+          - img [ref=e47]
+          - text: Appointment
+          - generic: 
+      - listitem [ref=e48]:
+        - link "Patient " [ref=e49] [cursor=pointer]:
+          - /url: "#/Patient"
+          - img [ref=e50]
+          - text: Patient
+          - generic: 
+      - listitem [ref=e51]:
+        - link "Procurement " [ref=e52] [cursor=pointer]:
+          - /url: "#/ProcurementMain"
+          - img [ref=e53]
+          - text: Procurement
+          - generic: 
+      - listitem [ref=e54]:
+        - link "Billing " [ref=e55] [cursor=pointer]:
+          - /url: "#/Billing"
+          - img [ref=e56]
+          - text: Billing
+          - generic: 
+      - listitem [ref=e57]:
+        - link "ClaimMgmt " [ref=e58] [cursor=pointer]:
+          - /url: "#/ClaimManagement"
+          - img [ref=e59]
+          - text: ClaimMgmt
+          - generic: 
+      - listitem [ref=e60]:
+        - link "Utilities " [ref=e61] [cursor=pointer]:
+          - /url: "#/Utilities"
+          - img [ref=e62]
+          - text: Utilities
+          - generic: 
+      - listitem [ref=e63]:
+        - link "MktReferral " [ref=e64] [cursor=pointer]:
+          - /url: "#/MktReferral"
+          - img [ref=e65]
+          - text: MktReferral
+          - generic: 
+      - listitem [ref=e66]:
+        - link "Reports " [ref=e67] [cursor=pointer]:
+          - /url: "#/Reports"
+          - img [ref=e68]
+          - text: Reports
+          - generic: 
+      - listitem [ref=e69]:
+        - link "Laboratory " [ref=e70] [cursor=pointer]:
+          - /url: "#/Lab"
+          - img [ref=e71]
+          - text: Laboratory
+          - generic: 
+      - listitem [ref=e72]:
+        - link "Radiology " [ref=e73] [cursor=pointer]:
+          - /url: "#/Radiology"
+          - img [ref=e74]
+          - text: Radiology
+          - generic: 
+      - listitem [ref=e75]:
+        - link "ADT " [ref=e76] [cursor=pointer]:
+          - /url: "#/ADTMain"
+          - img [ref=e77]
+          - text: ADT
+          - generic: 
+      - listitem [ref=e78]:
+        - link "Vaccination " [ref=e79] [cursor=pointer]:
+          - /url: "#/Vaccination"
+          - img [ref=e80]
+          - text: Vaccination
+          - generic: 
+      - listitem [ref=e81]:
+        - link "QueueMngmt " [ref=e82] [cursor=pointer]:
+          - /url: "#/QueueManagement"
+          - img [ref=e83]
+          - text: QueueMngmt
+          - generic: 
+      - listitem [ref=e84]:
+        - link "Inventory " [ref=e85] [cursor=pointer]:
+          - /url: "#/Inventory"
+          - img [ref=e86]
+          - text: Inventory
+          - generic: 
+      - listitem [ref=e87]:
+        - link "Accounting " [ref=e88] [cursor=pointer]:
+          - /url: "#/Accounting"
+          - img [ref=e89]
+          - text: Accounting
+          - generic: 
+      - listitem [ref=e90]:
+        - link "Emergency " [ref=e91] [cursor=pointer]:
+          - /url: "#/Emergency"
+          - img [ref=e92]
+          - text: Emergency
+          - generic: 
+      - listitem [ref=e93]:
+        - link "NHIF " [ref=e94] [cursor=pointer]:
+          - /url: "#/GovInsurance"
+          - img [ref=e95]
+          - text: NHIF
+          - generic: 
+      - listitem [ref=e96]:
+        - link "Maternity " [ref=e97] [cursor=pointer]:
+          - /url: "#/Maternity"
+          - img [ref=e98]
+          - text: Maternity
+          - generic: 
+      - listitem [ref=e99]:
+        - link "Helpdesk " [ref=e100] [cursor=pointer]:
+          - /url: "#/Helpdesk"
+          - img [ref=e101]
+          - text: Helpdesk
+          - generic: 
+      - listitem [ref=e102]:
+        - link "Nursing " [ref=e103] [cursor=pointer]:
+          - /url: "#/Nursing"
+          - img [ref=e104]
+          - text: Nursing
+          - generic: 
+      - listitem [ref=e105]:
+        - link "MedicalRecords " [ref=e106] [cursor=pointer]:
+          - /url: "#/Medical-records"
+          - img [ref=e107]
+          - text: MedicalRecords
+          - generic: 
+      - listitem [ref=e108]:
+        - link "Settings " [ref=e109] [cursor=pointer]:
+          - /url: "#/Settings"
+          - img [ref=e110]
+          - text: Settings
+          - generic: 
+      - listitem [ref=e111]:
+        - link "SystemAdmin " [ref=e112] [cursor=pointer]:
+          - /url: "#/SystemAdmin"
+          - img [ref=e113]
+          - text: SystemAdmin
+          - generic: 
+      - listitem [ref=e114]:
+        - link "Pharmacy " [ref=e115] [cursor=pointer]:
+          - /url: "#/Pharmacy"
+          - img [ref=e116]
+          - text: Pharmacy
+          - generic: 
+      - listitem [ref=e117]:
+        - link "SubStore " [ref=e118] [cursor=pointer]:
+          - /url: "#/WardSupply"
+          - img [ref=e119]
+          - text: SubStore
+          - generic: 
+      - listitem [ref=e120]:
+        - link "CSSD " [ref=e121] [cursor=pointer]:
+          - /url: "#/CSSD"
+          - img [ref=e122]
+          - text: CSSD
+          - generic: 
+      - listitem [ref=e123]:
+        - link "Incentive " [ref=e124] [cursor=pointer]:
+          - /url: "#/Incentive"
+          - img [ref=e125]
+          - text: Incentive
+          - generic: 
+      - listitem [ref=e126]:
+        - link "Verification " [ref=e127] [cursor=pointer]:
+          - /url: "#/Verification"
+          - img [ref=e128]
+          - text: Verification
+          - generic: 
+      - listitem [ref=e129]:
+        - link "FixedAssets " [ref=e130] [cursor=pointer]:
+          - /url: "#/FixedAssets"
+          - img [ref=e131]
+          - text: FixedAssets
+          - generic: 
+    - generic [ref=e135]:
+      - list [ref=e137]:
+        - listitem [ref=e138] [cursor=pointer]:
+          - link "Departments" [ref=e139]:
+            - /url: "#/Settings/DepartmentsManage"
+            - text: Departments
+        - listitem [ref=e140] [cursor=pointer]:
+          - link "Radiology" [ref=e141]:
+            - /url: "#/Settings/RadiologyManage"
+            - text: Radiology
+        - listitem [ref=e142] [cursor=pointer]:
+          - link "ADT" [ref=e143]:
+            - /url: "#/Settings/ADTManage"
+            - text: ADT
+        - listitem [ref=e144] [cursor=pointer]:
+          - link "Security" [ref=e145]:
+            - /url: "#/Settings/SecurityManage"
+            - text: Security
+        - listitem [ref=e146] [cursor=pointer]:
+          - link "Billing" [ref=e147]:
+            - /url: "#/Settings/BillingManage"
+            - text: Billing
+        - listitem [ref=e148] [cursor=pointer]:
+          - link "Employee" [ref=e149]:
+            - /url: "#/Settings/EmployeeManage"
+            - text: Employee
+        - listitem [ref=e150] [cursor=pointer]:
+          - link "Geolocation" [ref=e151]:
+            - /url: "#/Settings/GeolocationManage"
+            - text: Geolocation
+        - listitem [ref=e152] [cursor=pointer]:
+          - link "Clinical" [ref=e153]:
+            - /url: "#/Settings/ClinicalManage"
+            - text: Clinical
+        - listitem [ref=e154] [cursor=pointer]:
+          - link "Manage Tax" [ref=e155]:
+            - /url: "#/Settings/TaxManage"
+            - text: Manage Tax
+        - listitem [ref=e156] [cursor=pointer]:
+          - link "Dynamic Templates" [ref=e157]:
+            - /url: "#/Settings/DynamicTemplates"
+            - text: Dynamic Templates
+        - listitem [ref=e158] [cursor=pointer]:
+          - link "External Referrals" [ref=e159]:
+            - /url: "#/Settings/ExtReferral"
+            - text: External Referrals
+        - listitem [ref=e160] [cursor=pointer]:
+          - link "Core CFG Parameters" [ref=e161]:
+            - /url: "#/Settings/EditCoreCFG"
+            - text: Core CFG Parameters
+        - listitem [ref=e162] [cursor=pointer]:
+          - generic [ref=e163]: More...
+      - generic [ref=e167]:
+        - generic [ref=e168] [cursor=pointer]:
+          - generic [ref=e169]: 
+          - text: Add New Price Category
+        - generic [ref=e173]:
+          - generic [ref=e174]:
+            - generic [ref=e175]: Showing 3 / 3 results
+            - textbox "search" [ref=e177]
+          - generic [ref=e180]:
+            - grid [ref=e182]:
+              - row "Code Name Description Is Default Is Active Registration ? Admission ? Action" [ref=e183] [cursor=pointer]:
+                - columnheader "Code" [ref=e186]
+                - columnheader "Name" [ref=e189]
+                - columnheader "Description" [ref=e192]
+                - columnheader "Is Default" [ref=e195]
+                - columnheader "Is Active" [ref=e198]
+                - columnheader "Registration ?" [ref=e201]
+                - columnheader "Admission ?" [ref=e204]
+                - columnheader "Action" [ref=e207]
+              - generic [ref=e208]:
+                - row "NHIF-1 NHIF General SSS true false true true Activate" [ref=e209]:
+                  - gridcell "NHIF-1" [ref=e210]
+                  - gridcell "NHIF General" [ref=e211]
+                  - gridcell "SSS" [ref=e212]
+                  - gridcell "true" [ref=e213]
+                  - gridcell "false" [ref=e214]
+                  - gridcell "true" [ref=e215]
+                  - gridcell "true" [ref=e216]
+                  - gridcell "Activate" [ref=e217]:
+                    - generic [ref=e218]: Activate
+                - row "NHIF-2 NHIF CAPITATION AAA true false true true Activate" [ref=e219]:
+                  - gridcell "NHIF-2" [ref=e220]
+                  - gridcell "NHIF CAPITATION" [ref=e221]
+                  - gridcell "AAA" [ref=e222]
+                  - gridcell "true" [ref=e223]
+                  - gridcell "false" [ref=e224]
+                  - gridcell "true" [ref=e225]
+                  - gridcell "true" [ref=e226]
+                  - gridcell "Activate" [ref=e227]:
+                    - generic [ref=e228]: Activate
+                - row "Norm1 Normal Normal true false false false Activate" [ref=e229]:
+                  - gridcell "Norm1" [ref=e230]
+                  - gridcell "Normal" [ref=e231]
+                  - gridcell "Normal" [ref=e232]
+                  - gridcell "true" [ref=e233]
+                  - gridcell "false" [ref=e234]
+                  - gridcell "false" [ref=e235]
+                  - gridcell "false" [ref=e236]
+                  - gridcell "Activate" [ref=e237]:
+                    - generic [ref=e238]: Activate
+            - generic [ref=e239]:
+              - generic [ref=e240]: 1 to 3 of 3
+              - generic [ref=e241]:
+                - button "First" [disabled] [ref=e242]
+                - button "Previous" [disabled] [ref=e243]
+                - text: Page 1 of 1
+                - button "Next" [disabled] [ref=e244]
+                - button "Last" [disabled] [ref=e245]
+```
